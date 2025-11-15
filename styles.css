@@ -1,0 +1,93 @@
+/* styles.css - simple responsive layout */
+:root{
+  --primary:#1f7a8c;
+  --muted:#6b7280;
+  --card:#ffffff;
+  --bg:#f4f7fb;
+  --radius:12px;
+}
+
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif; margin:0; background:var(--bg); color:#111}
+.header{
+  background:linear-gradient(90deg,var(--primary), #2b9aa3);
+  color:#fff; padding:18px 16px; display:flex; align-items:center; justify-content:space-between;
+}
+.brand{display:flex;
+  align-items:center;
+   gap:12px}
+.brand img{width:46px;
+   height:46px; 
+   object-fit:cover; border-radius:8px; 
+   background:#fff}
+.brand h1{font-size:18px;
+   margin:0}
+.nav{display:flex; gap:12px}
+.nav a{color:#fff;
+   text-decoration:none;padding:8px 12px; 
+   border-radius:8px}
+.nav a:hover{background:rgba(255,255,255,0.08)}
+.container{max-width:1100px;margin:24px auto;padding:12px}
+.grid{display:grid; grid-template-columns:1fr 380px; gap:18px}
+@media(max-width:900px){ .grid{grid-template-columns:1fr} .nav{display:none} .mobile-toggle{display:block} }
+.card{background:var(--card); 
+  border-radius:var(--radius); 
+  padding:16px; box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+.form-group{
+  margin-bottom:12px;
+}
+label{
+  display:block;
+  font-weight:600;
+  margin-bottom:6px}
+input[type="text"],
+ input[type="email"], 
+ input[type="date"], 
+ select, textarea{
+  width:100%; 
+  padding:10px 12px;
+   border:1px solid #e6e9ee; 
+   border-radius:8px;
+    outline:none;
+}
+button{background:var(--primary); 
+  color:#fff; border:0; padding:10px 14px; 
+  border-radius:10px; cursor:pointer;
+}
+button.secondary{
+  background:#4b5563}
+.table{
+  width:100%; 
+  border-collapse:collapse}
+.table th,
+
+
+.table td{
+  padding:10px; 
+  border-bottom:1px solid #eff2f7;
+   text-align:left}
+.actions a{
+  margin-right:6px; 
+  font-size:13px; 
+  text-decoration:none; 
+  color:var(--primary)}
+.small{
+  font-size:13px;
+   color:var(--muted)}
+.header-right{
+  display:flex;
+   align-items:center;
+    gap:12px}
+.mobile-toggle{
+  display:none; 
+  background:transparent;
+   border:0; color:#fff;
+    font-size:18px}
+
+/* footer */
+.footer{
+  margin-top:18px; 
+  text-align:center; 
+  color:var(--muted); 
+  font-size:13px;
+   padding:16px}
